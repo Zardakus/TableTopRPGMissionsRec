@@ -1,0 +1,217 @@
+:root {
+    --bg-wood: #2c1e16;
+    --card-parchment: #e8d8c8;
+    --card-parchment-dark: #d4c3b3;
+    --text-ink: #1a110a;
+    --metal-gold: #b89947;
+    --metal-gold-hover: #d1b15c;
+    --metal-iron: #4a4a4a;
+    --magic-glow: #8a2be2;
+    --font-title: 'Cinzel Decorative', cursive;
+    --font-body: 'EB Garamond', serif;
+}
+
+body {
+    background-color: var(--bg-wood);
+    color: var(--text-ink);
+    font-family: var(--font-body);
+    /* Wood texture via CSS radial gradients */
+    background-image: 
+        radial-gradient(circle at 50% 50%, rgba(0,0,0,0) 0%, rgba(0,0,0,0.5) 100%),
+        repeating-linear-gradient(0deg, transparent, transparent 20px, rgba(0,0,0,0.1) 20px, rgba(0,0,0,0.1) 22px);
+    padding: 20px;
+    padding-bottom: 50px;
+}
+
+.rpg-title {
+    font-family: var(--font-title);
+    color: var(--card-parchment);
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+}
+
+.rpg-subtitle {
+    font-family: var(--font-title);
+    color: var(--text-ink);
+    border-bottom: 2px solid var(--metal-gold);
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+/* Base styling for RPG Cards */
+.rpg-card {
+    background: radial-gradient(circle at center, var(--card-parchment), var(--card-parchment-dark));
+    border: 4px solid var(--metal-iron);
+    border-radius: 8px;
+    box-shadow: 
+        inset 0 0 20px rgba(0,0,0,0.5), /* Burned edges */
+        0 8px 16px rgba(0,0,0,0.6); /* Drop shadow on wood */
+    color: var(--text-ink);
+}
+
+.rpg-card-header {
+    background-color: var(--metal-iron);
+    color: var(--card-parchment);
+    padding: 10px 15px;
+    font-family: var(--font-title);
+    border-bottom: 2px solid var(--metal-gold);
+}
+
+.rpg-card-header h4 {
+    margin: 0;
+}
+
+.rpg-card-body {
+    padding: 20px;
+}
+
+/* Forms & Inputs */
+.rpg-label {
+    font-weight: 600;
+}
+
+.rpg-input {
+    background-color: rgba(255,255,255,0.6);
+    border: 1px solid var(--metal-iron);
+    color: var(--text-ink);
+    font-family: var(--font-body);
+}
+
+.rpg-input:focus {
+    background-color: #fff;
+    box-shadow: 0 0 5px var(--metal-gold);
+    border-color: var(--metal-gold);
+}
+
+/* Buttons */
+.rpg-btn {
+    font-family: var(--font-title);
+    font-weight: bold;
+    border: 2px solid var(--metal-iron);
+    border-radius: 4px;
+    background-color: var(--metal-gold);
+    color: var(--text-ink);
+    transition: all 0.2s ease;
+    box-shadow: inset 0 0 5px rgba(255,255,255,0.5), 0 4px 6px rgba(0,0,0,0.4);
+}
+
+.rpg-btn:hover:not(:disabled) {
+    background-color: var(--metal-gold-hover);
+    transform: translateY(-2px);
+    box-shadow: inset 0 0 8px rgba(255,255,255,0.7), 0 6px 8px rgba(0,0,0,0.5);
+    color: var(--text-ink);
+}
+
+.rpg-btn:disabled {
+    background-color: #7a7a7a;
+    border-color: #5a5a5a;
+    color: #4a4a4a;
+    box-shadow: none;
+    cursor: not-allowed;
+}
+
+.btn-recommend:not(:disabled) {
+    background-color: var(--magic-glow);
+    color: white;
+    border-color: #4b0082;
+}
+
+.btn-recommend:hover:not(:disabled) {
+    background-color: #9a4beb;
+    color: white;
+    box-shadow: 0 0 15px var(--magic-glow);
+}
+
+/* Mission Cards (Bounty Board) */
+.mission-card {
+    background: radial-gradient(circle at center, var(--card-parchment), #cfb9a3);
+    border: none;
+    border-radius: 2px;
+    box-shadow: 
+        inset 0 0 15px rgba(100, 70, 30, 0.4), 
+        3px 3px 6px rgba(0,0,0,0.5);
+    margin-bottom: 20px;
+    height: 100%;
+    position: relative;
+    /* Optional: Slight rotation for a "pinned to board" look */
+    /* transform: rotate(calc(-2deg + 4deg * var(--random-rot, 0.5))); */
+}
+
+/* Pseudo-element for a pin */
+.mission-card::before {
+    content: '';
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 12px;
+    height: 12px;
+    background: radial-gradient(circle at 30% 30%, #a9a9a9, #2b2b2b);
+    border-radius: 50%;
+    box-shadow: 2px 2px 3px rgba(0,0,0,0.6);
+}
+
+.mission-card .card-body {
+    padding-top: 30px; /* Space for the pin */
+    display: flex;
+    flex-direction: column;
+}
+
+.mission-card .card-title {
+    font-family: var(--font-title);
+    font-size: 1.25rem;
+    color: #4a1c1c; /* Blood/dark red ink */
+    text-align: center;
+    border-bottom: 1px dashed #8a6a4a;
+    padding-bottom: 8px;
+    margin-bottom: 10px;
+}
+
+.mission-card .play-now-btn {
+    margin-top: auto;
+    font-family: var(--font-title);
+    background-color: #4a1c1c;
+    border: 1px solid #2a0c0c;
+    color: #e8d8c8;
+}
+.mission-card .play-now-btn:hover {
+    background-color: #6a2c2c;
+    color: white;
+}
+
+/* Past Missions list */
+.past-playedMission {
+    background-color: rgba(0,0,0,0.05);
+    padding: 8px 12px;
+    margin: 5px 0;
+    border-radius: 3px;
+    font-size: 0.9em;
+    border-left: 4px solid var(--metal-iron);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    box-shadow: inset 0 0 5px rgba(0,0,0,0.1);
+}
+
+.past-playedMission:hover {
+    background-color: rgba(138, 43, 226, 0.1);
+    border-left: 4px solid #8a2be2;
+}
+
+.past-playedMission-highlight {
+    background-color: rgba(184, 153, 71, 0.2);
+    border-left: 4px solid var(--metal-gold);
+}
+
+/* Archives */
+.player-playedMission-summary {
+    border-bottom: 1px dashed var(--metal-gold);
+    padding: 10px 0;
+}
+
+.player-playedMission-summary:last-child {
+    border-bottom: none;
+}
+
+/* Typography specifics */
+p.card-text {
+    line-height: 1.6;
+}
