@@ -1,0 +1,24 @@
+{
+    "name": "tabletop-rpg-missions-rec",
+    "version": "1.0.0",
+    "description": "A TableTop RPG Mission recommendation system with TensorFlow.js",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "start": "browser-sync -w . --server --files \"index.html, data/*.json, js/*.js\" --port 3000",
+        "test": "vitest run"
+    },
+    "keywords": [
+        "ecommerce",
+        "tensorflow",
+        "recommendation",
+        "javascript"
+    ],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "browser-sync": "^3.0.4",
+        "jsdom": "^30.0.1",
+        "vitest": "^4.1.11"
+    }
+}
