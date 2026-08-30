@@ -1,0 +1,745 @@
+[
+    {
+        "id": 1,
+        "name": "Aragorn",
+        "level": 12,
+        "playedMissions": [
+            {
+                "id": 3,
+                "name": "Dragon's Lair",
+                "theme": "Exploration",
+                "difficulty": 9,
+                "reward": "Magic Items",
+                "monster": "Dragons",
+                "duration": 8
+            },
+            {
+                "id": 5,
+                "name": "Lost City of Gold",
+                "theme": "Exploration",
+                "difficulty": 7,
+                "reward": "Gold",
+                "monster": "Undead",
+                "duration": 6
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Gimli",
+        "level": 8,
+        "playedMissions": [
+            {
+                "id": 1,
+                "name": "The Goblin Cave",
+                "theme": "Combat",
+                "difficulty": 2,
+                "reward": "Gold",
+                "monster": "Goblinoids",
+                "duration": 2
+            },
+            {
+                "id": 8,
+                "name": "Orc Warlord's Keep",
+                "theme": "Combat",
+                "difficulty": 6,
+                "reward": "Magic Items",
+                "monster": "Goblinoids",
+                "duration": 4
+            },
+            {
+                "id": 4,
+                "name": "Bandit Camp Raid",
+                "theme": "Combat",
+                "difficulty": 3,
+                "reward": "Gold",
+                "monster": "Beasts",
+                "duration": 3
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Legolas",
+        "level": 10,
+        "playedMissions": [
+            {
+                "id": 7,
+                "name": "Whispers in the Woods",
+                "theme": "Investigation",
+                "difficulty": 2,
+                "reward": "Experience",
+                "monster": "Beasts",
+                "duration": 2
+            },
+            {
+                "id": 9,
+                "name": "Sky Island Expedition",
+                "theme": "Exploration",
+                "difficulty": 8,
+                "reward": "Fame",
+                "monster": "Dragons",
+                "duration": 7
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "name": "Gandalf",
+        "level": 20,
+        "playedMissions": [
+            {
+                "id": 6,
+                "name": "The Lich's Tomb",
+                "theme": "Combat",
+                "difficulty": 10,
+                "reward": "Magic Items",
+                "monster": "Undead",
+                "duration": 5
+            },
+            {
+                "id": 10,
+                "name": "Cult of the Shadow",
+                "theme": "Investigation",
+                "difficulty": 5,
+                "reward": "Experience",
+                "monster": "Undead",
+                "duration": 5
+            },
+            {
+                "id": 3,
+                "name": "Dragon's Lair",
+                "theme": "Exploration",
+                "difficulty": 9,
+                "reward": "Magic Items",
+                "monster": "Dragons",
+                "duration": 8
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "name": "Frodo",
+        "level": 3,
+        "playedMissions": [
+            {
+                "id": 7,
+                "name": "Whispers in the Woods",
+                "theme": "Investigation",
+                "difficulty": 2,
+                "reward": "Experience",
+                "monster": "Beasts",
+                "duration": 2
+            },
+            {
+                "id": 2,
+                "name": "Mystery at the Manor",
+                "theme": "Investigation",
+                "difficulty": 4,
+                "reward": "Fame",
+                "monster": "Undead",
+                "duration": 4
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "name": "Merry_6",
+        "level": 3,
+        "playedMissions": [
+            {
+                "id": 25,
+                "name": "Burning Village of the Goblinoids",
+                "theme": "Investigation",
+                "difficulty": 3,
+                "reward": "Experience",
+                "monster": "Goblinoids",
+                "duration": 2
+            },
+            {
+                "id": 29,
+                "name": "Burning Keep of the Beasts",
+                "theme": "Stealth",
+                "difficulty": 2,
+                "reward": "Experience",
+                "monster": "Beasts",
+                "duration": 1
+            },
+            {
+                "id": 31,
+                "name": "Cursed Crypt of the Elementals",
+                "theme": "Investigation",
+                "difficulty": 7,
+                "reward": "Fame",
+                "monster": "Elementals",
+                "duration": 6
+            },
+            {
+                "id": 10,
+                "name": "Cult of the Shadow",
+                "theme": "Investigation",
+                "difficulty": 5,
+                "reward": "Experience",
+                "monster": "Undead",
+                "duration": 5
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "name": "Eowyn_7",
+        "level": 10,
+        "playedMissions": [
+            {
+                "id": 8,
+                "name": "Orc Warlord's Keep",
+                "theme": "Combat",
+                "difficulty": 6,
+                "reward": "Magic Items",
+                "monster": "Goblinoids",
+                "duration": 4
+            },
+            {
+                "id": 31,
+                "name": "Cursed Crypt of the Elementals",
+                "theme": "Investigation",
+                "difficulty": 7,
+                "reward": "Fame",
+                "monster": "Elementals",
+                "duration": 6
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "name": "Bilbo_8",
+        "level": 12,
+        "playedMissions": [
+            {
+                "id": 10,
+                "name": "Cult of the Shadow",
+                "theme": "Investigation",
+                "difficulty": 5,
+                "reward": "Experience",
+                "monster": "Undead",
+                "duration": 5
+            },
+            {
+                "id": 14,
+                "name": "Hidden Crypt of the Undead",
+                "theme": "Stealth",
+                "difficulty": 2,
+                "reward": "Gold",
+                "monster": "Undead",
+                "duration": 1
+            },
+            {
+                "id": 4,
+                "name": "Bandit Camp Raid",
+                "theme": "Combat",
+                "difficulty": 3,
+                "reward": "Gold",
+                "monster": "Beasts",
+                "duration": 3
+            }
+        ]
+    },
+    {
+        "id": 9,
+        "name": "Theoden_9",
+        "level": 15,
+        "playedMissions": [
+            {
+                "id": 17,
+                "name": "Ancient Village of the Goblinoids",
+                "theme": "Diplomacy",
+                "difficulty": 5,
+                "reward": "Gold",
+                "monster": "Goblinoids",
+                "duration": 4
+            },
+            {
+                "id": 27,
+                "name": "Frozen Crypt of the Goblinoids",
+                "theme": "Diplomacy",
+                "difficulty": 5,
+                "reward": "Gold",
+                "monster": "Goblinoids",
+                "duration": 3
+            },
+            {
+                "id": 28,
+                "name": "Dark Labyrinth of the Goblinoids",
+                "theme": "Stealth",
+                "difficulty": 3,
+                "reward": "Experience",
+                "monster": "Goblinoids",
+                "duration": 3
+            },
+            {
+                "id": 32,
+                "name": "Hidden Labyrinth of the Goblinoids",
+                "theme": "Combat",
+                "difficulty": 1,
+                "reward": "Secrets",
+                "monster": "Goblinoids",
+                "duration": 1
+            }
+        ]
+    },
+    {
+        "id": 10,
+        "name": "Faramir_10",
+        "level": 12,
+        "playedMissions": [
+            {
+                "id": 40,
+                "name": "Shattered Cavern of the Elementals",
+                "theme": "Exploration",
+                "difficulty": 7,
+                "reward": "Secrets",
+                "monster": "Elementals",
+                "duration": 6
+            },
+            {
+                "id": 38,
+                "name": "Cursed Keep of the Humanoids",
+                "theme": "Exploration",
+                "difficulty": 5,
+                "reward": "Fame",
+                "monster": "Humanoids",
+                "duration": 4
+            },
+            {
+                "id": 5,
+                "name": "Lost City of Gold",
+                "theme": "Exploration",
+                "difficulty": 7,
+                "reward": "Gold",
+                "monster": "Undead",
+                "duration": 6
+            },
+            {
+                "id": 28,
+                "name": "Dark Labyrinth of the Goblinoids",
+                "theme": "Stealth",
+                "difficulty": 3,
+                "reward": "Experience",
+                "monster": "Goblinoids",
+                "duration": 3
+            },
+            {
+                "id": 8,
+                "name": "Orc Warlord's Keep",
+                "theme": "Combat",
+                "difficulty": 6,
+                "reward": "Magic Items",
+                "monster": "Goblinoids",
+                "duration": 4
+            }
+        ]
+    },
+    {
+        "id": 11,
+        "name": "Thorin_11",
+        "level": 8,
+        "playedMissions": [
+            {
+                "id": 13,
+                "name": "Burning Crypt of the Dragons",
+                "theme": "Diplomacy",
+                "difficulty": 6,
+                "reward": "Experience",
+                "monster": "Dragons",
+                "duration": 5
+            },
+            {
+                "id": 38,
+                "name": "Cursed Keep of the Humanoids",
+                "theme": "Exploration",
+                "difficulty": 5,
+                "reward": "Fame",
+                "monster": "Humanoids",
+                "duration": 4
+            },
+            {
+                "id": 11,
+                "name": "Dark Tower of the Humanoids",
+                "theme": "Exploration",
+                "difficulty": 9,
+                "reward": "Knowledge",
+                "monster": "Humanoids",
+                "duration": 6
+            }
+        ]
+    },
+    {
+        "id": 12,
+        "name": "Boromir_12",
+        "level": 4,
+        "playedMissions": [
+            {
+                "id": 29,
+                "name": "Burning Keep of the Beasts",
+                "theme": "Stealth",
+                "difficulty": 2,
+                "reward": "Experience",
+                "monster": "Beasts",
+                "duration": 1
+            },
+            {
+                "id": 26,
+                "name": "Burning Spire of the Undead",
+                "theme": "Stealth",
+                "difficulty": 1,
+                "reward": "Knowledge",
+                "monster": "Undead",
+                "duration": 1
+            },
+            {
+                "id": 16,
+                "name": "Shattered Cavern of the Goblinoids",
+                "theme": "Exploration",
+                "difficulty": 3,
+                "reward": "Knowledge",
+                "monster": "Goblinoids",
+                "duration": 3
+            },
+            {
+                "id": 8,
+                "name": "Orc Warlord's Keep",
+                "theme": "Combat",
+                "difficulty": 6,
+                "reward": "Magic Items",
+                "monster": "Goblinoids",
+                "duration": 4
+            }
+        ]
+    },
+    {
+        "id": 13,
+        "name": "Thorin_13",
+        "level": 16,
+        "playedMissions": [
+            {
+                "id": 19,
+                "name": "Bloody Spire of the Elementals",
+                "theme": "Investigation",
+                "difficulty": 3,
+                "reward": "Gold",
+                "monster": "Elementals",
+                "duration": 3
+            },
+            {
+                "id": 22,
+                "name": "Silent Crypt of the Beasts",
+                "theme": "Investigation",
+                "difficulty": 5,
+                "reward": "Fame",
+                "monster": "Beasts",
+                "duration": 5
+            },
+            {
+                "id": 16,
+                "name": "Shattered Cavern of the Goblinoids",
+                "theme": "Exploration",
+                "difficulty": 3,
+                "reward": "Knowledge",
+                "monster": "Goblinoids",
+                "duration": 3
+            }
+        ]
+    },
+    {
+        "id": 14,
+        "name": "Elrond_14",
+        "level": 17,
+        "playedMissions": [
+            {
+                "id": 33,
+                "name": "Frozen Crypt of the Beasts",
+                "theme": "Combat",
+                "difficulty": 2,
+                "reward": "Secrets",
+                "monster": "Beasts",
+                "duration": 1
+            },
+            {
+                "id": 6,
+                "name": "The Lich's Tomb",
+                "theme": "Combat",
+                "difficulty": 10,
+                "reward": "Magic Items",
+                "monster": "Undead",
+                "duration": 5
+            },
+            {
+                "id": 15,
+                "name": "Hidden Spire of the Demons",
+                "theme": "Stealth",
+                "difficulty": 10,
+                "reward": "Secrets",
+                "monster": "Demons",
+                "duration": 5
+            },
+            {
+                "id": 32,
+                "name": "Hidden Labyrinth of the Goblinoids",
+                "theme": "Combat",
+                "difficulty": 1,
+                "reward": "Secrets",
+                "monster": "Goblinoids",
+                "duration": 1
+            }
+        ]
+    },
+    {
+        "id": 15,
+        "name": "Pippin_15",
+        "level": 17,
+        "playedMissions": [
+            {
+                "id": 8,
+                "name": "Orc Warlord's Keep",
+                "theme": "Combat",
+                "difficulty": 6,
+                "reward": "Magic Items",
+                "monster": "Goblinoids",
+                "duration": 4
+            },
+            {
+                "id": 4,
+                "name": "Bandit Camp Raid",
+                "theme": "Combat",
+                "difficulty": 3,
+                "reward": "Gold",
+                "monster": "Beasts",
+                "duration": 3
+            },
+            {
+                "id": 1,
+                "name": "The Goblin Cave",
+                "theme": "Combat",
+                "difficulty": 2,
+                "reward": "Gold",
+                "monster": "Goblinoids",
+                "duration": 2
+            },
+            {
+                "id": 18,
+                "name": "Silent Cavern of the Demons",
+                "theme": "Diplomacy",
+                "difficulty": 6,
+                "reward": "Secrets",
+                "monster": "Demons",
+                "duration": 3
+            }
+        ]
+    },
+    {
+        "id": 16,
+        "name": "Samwise_16",
+        "level": 15,
+        "playedMissions": [
+            {
+                "id": 8,
+                "name": "Orc Warlord's Keep",
+                "theme": "Combat",
+                "difficulty": 6,
+                "reward": "Magic Items",
+                "monster": "Goblinoids",
+                "duration": 4
+            },
+            {
+                "id": 33,
+                "name": "Frozen Crypt of the Beasts",
+                "theme": "Combat",
+                "difficulty": 2,
+                "reward": "Secrets",
+                "monster": "Beasts",
+                "duration": 1
+            },
+            {
+                "id": 23,
+                "name": "Ancient Spire of the Humanoids",
+                "theme": "Investigation",
+                "difficulty": 8,
+                "reward": "Gold",
+                "monster": "Humanoids",
+                "duration": 7
+            },
+            {
+                "id": 26,
+                "name": "Burning Spire of the Undead",
+                "theme": "Stealth",
+                "difficulty": 1,
+                "reward": "Knowledge",
+                "monster": "Undead",
+                "duration": 1
+            }
+        ]
+    },
+    {
+        "id": 17,
+        "name": "Faramir_17",
+        "level": 6,
+        "playedMissions": [
+            {
+                "id": 39,
+                "name": "Shattered Mountain of the Elementals",
+                "theme": "Investigation",
+                "difficulty": 8,
+                "reward": "Secrets",
+                "monster": "Elementals",
+                "duration": 6
+            },
+            {
+                "id": 40,
+                "name": "Shattered Cavern of the Elementals",
+                "theme": "Exploration",
+                "difficulty": 7,
+                "reward": "Secrets",
+                "monster": "Elementals",
+                "duration": 6
+            },
+            {
+                "id": 27,
+                "name": "Frozen Crypt of the Goblinoids",
+                "theme": "Diplomacy",
+                "difficulty": 5,
+                "reward": "Gold",
+                "monster": "Goblinoids",
+                "duration": 3
+            },
+            {
+                "id": 19,
+                "name": "Bloody Spire of the Elementals",
+                "theme": "Investigation",
+                "difficulty": 3,
+                "reward": "Gold",
+                "monster": "Elementals",
+                "duration": 3
+            }
+        ]
+    },
+    {
+        "id": 18,
+        "name": "Theoden_18",
+        "level": 18,
+        "playedMissions": [
+            {
+                "id": 35,
+                "name": "Dark Temple of the Goblinoids",
+                "theme": "Stealth",
+                "difficulty": 1,
+                "reward": "Experience",
+                "monster": "Goblinoids",
+                "duration": 1
+            },
+            {
+                "id": 20,
+                "name": "Shattered Crypt of the Goblinoids",
+                "theme": "Exploration",
+                "difficulty": 4,
+                "reward": "Secrets",
+                "monster": "Goblinoids",
+                "duration": 3
+            },
+            {
+                "id": 17,
+                "name": "Ancient Village of the Goblinoids",
+                "theme": "Diplomacy",
+                "difficulty": 5,
+                "reward": "Gold",
+                "monster": "Goblinoids",
+                "duration": 4
+            },
+            {
+                "id": 10,
+                "name": "Cult of the Shadow",
+                "theme": "Investigation",
+                "difficulty": 5,
+                "reward": "Experience",
+                "monster": "Undead",
+                "duration": 5
+            },
+            {
+                "id": 18,
+                "name": "Silent Cavern of the Demons",
+                "theme": "Diplomacy",
+                "difficulty": 6,
+                "reward": "Secrets",
+                "monster": "Demons",
+                "duration": 3
+            }
+        ]
+    },
+    {
+        "id": 19,
+        "name": "Arwen_19",
+        "level": 18,
+        "playedMissions": [
+            {
+                "id": 2,
+                "name": "Mystery at the Manor",
+                "theme": "Investigation",
+                "difficulty": 4,
+                "reward": "Fame",
+                "monster": "Undead",
+                "duration": 4
+            },
+            {
+                "id": 26,
+                "name": "Burning Spire of the Undead",
+                "theme": "Stealth",
+                "difficulty": 1,
+                "reward": "Knowledge",
+                "monster": "Undead",
+                "duration": 1
+            },
+            {
+                "id": 14,
+                "name": "Hidden Crypt of the Undead",
+                "theme": "Stealth",
+                "difficulty": 2,
+                "reward": "Gold",
+                "monster": "Undead",
+                "duration": 1
+            },
+            {
+                "id": 17,
+                "name": "Ancient Village of the Goblinoids",
+                "theme": "Diplomacy",
+                "difficulty": 5,
+                "reward": "Gold",
+                "monster": "Goblinoids",
+                "duration": 4
+            }
+        ]
+    },
+    {
+        "id": 20,
+        "name": "Pippin_20",
+        "level": 7,
+        "playedMissions": [
+            {
+                "id": 33,
+                "name": "Frozen Crypt of the Beasts",
+                "theme": "Combat",
+                "difficulty": 2,
+                "reward": "Secrets",
+                "monster": "Beasts",
+                "duration": 1
+            },
+            {
+                "id": 12,
+                "name": "Burning Labyrinth of the Elementals",
+                "theme": "Investigation",
+                "difficulty": 3,
+                "reward": "Secrets",
+                "monster": "Elementals",
+                "duration": 2
+            }
+        ]
+    }
+]
